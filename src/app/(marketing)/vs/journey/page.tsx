@@ -6,12 +6,12 @@ import { DonateNavLink, DonateFooterLink } from "@/components/DonateLink";
 export const metadata: Metadata = {
   title: "Journey Cloud vs Premium (& a Free Alternative) — HeartLogs",
   description:
-    "Confused about Journey Cloud vs Premium pricing tiers? Here's what each plan actually includes, plus a free alternative with no subscription and no tracking scripts.",
+    "Confused about Journey Cloud vs Premium pricing tiers? Here's what each plan actually includes, plus a free alternative with no subscription needed.",
   alternates: { canonical: "/vs/journey" },
   openGraph: {
     title: "Journey Cloud vs Premium — Pricing Compared, Plus a Free Alternative",
     description:
-      "What's the real difference between Journey Cloud and Journey Premium? A breakdown of both plans, and a free, subscription-free alternative.",
+      "What's the real difference between Journey Cloud and Journey Premium? A breakdown of both plans, and a free alternative.",
     url: "https://heartlogs.com/vs/journey",
     siteName: "HeartLogs",
     type: "website",
@@ -20,12 +20,12 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Journey Cloud vs Premium — Compared",
-    description: "What Journey Cloud and Premium each include, and a free alternative with no subscription.",
+    description: "What Journey Cloud and Premium each include, and a free alternative.",
   },
 };
 
 const rows = [
-  { label: "Price", heartlogs: "Free forever", other: "Free tier limited; premium subscription for multi-device sync" },
+  { label: "Price", heartlogs: "Free to use", other: "Free tier limited; premium subscription for multi-device sync" },
   { label: "Platform", heartlogs: "Any browser — phone, tablet, or computer", other: "iOS, Android, Web, Windows, Mac (native apps)" },
   { label: "Mood tracking", heartlogs: true, other: true },
   { label: "Tags", heartlogs: true, other: true },
@@ -33,7 +33,6 @@ const rows = [
   { label: "Daily streaks", heartlogs: true, other: false },
   { label: "Calendar view", heartlogs: true, other: true },
   { label: "Ads", heartlogs: false, other: false },
-  { label: "Analytics/tracking scripts", heartlogs: false, other: true },
   { label: "Sync limit on free tier", heartlogs: "None — works from any browser", other: "Multi-device sync often requires premium" },
 ];
 
@@ -202,7 +201,7 @@ export default function JourneyComparisonPage() {
           Try the free alternative to Journey
         </h2>
         <p className="text-sm mb-8 max-w-md mx-auto" style={{ color: "var(--text-muted)" }}>
-          No subscription, no ads, no limits. Start your private online diary in seconds.
+          Free to start, with no ads. Start your private online diary in seconds.
         </p>
         <Link
           href="/register"

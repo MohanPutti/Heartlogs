@@ -12,6 +12,8 @@ import { format } from "date-fns";
 import { ArrowLeft, Loader2, Save, Check } from "lucide-react";
 import { DatePicker } from "@/components/ui/DatePicker";
 import { EntryType, Mood } from "@/types";
+import { openEntry } from "@/lib/vault";
+import { VoiceNotes } from "@/components/plus/VoiceNotes";
 
 export default function EditEntryPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -27,9 +29,9 @@ export default function EditEntryPage({ params }: { params: Promise<{ id: string
     fetch(`/api/entries/${id}`)
       .then((r) => {
         if (!r.ok) { router.push("/dashboard"); return null; }
-        return r.json();
+        return r.json().then(openEntry<EntryType>);
       })
-      .then((data: EntryType | null) => {
+      .then((data: EntryType | null | undefined) => {
         if (!data) return;
         setTitle(data.title);
         setContent(data.content);
@@ -84,6 +86,7 @@ export default function EditEntryPage({ params }: { params: Promise<{ id: string
         <MoodSelector />
         <div className="h-4 w-px" style={{ background: "var(--border)" }} />
         <TagsInput />
+        <VoiceNotes entryId={id} editable />
       </div>
 
       <div className="flex-1 overflow-hidden">

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { formatEntry } from "@/lib/prisma-types";
+import { rejectPlaintext } from "@/lib/vault-server";
 
 export async function GET(req: NextRequest) {
   const session = await auth();
@@ -46,6 +47,8 @@ export async function POST(req: NextRequest) {
   if (!session?.user?.id) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
   const { title, content, mood, tags, wordCount, entryDate } = await req.json();
+  const rejected = await rejectPlaintext(session.user.id, title, content);
+  if (rejected) return rejected;
 
   const createdAt = entryDate ? new Date(entryDate) : undefined;
 

@@ -9,6 +9,7 @@ import { PenLine, BookText } from "lucide-react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { useSession } from "next-auth/react";
+import { openEntries } from "@/lib/vault";
 import { AppLockNudge } from "@/components/app-lock/AppLockNudge";
 
 interface Stats {
@@ -28,8 +29,8 @@ export default function DashboardPage() {
     Promise.all([
       fetch("/api/entries?limit=12").then((r) => r.json()),
       fetch("/api/stats").then((r) => r.json()),
-    ]).then(([entriesData, statsData]) => {
-      setEntries(entriesData.entries ?? []);
+    ]).then(async ([entriesData, statsData]) => {
+      setEntries(await openEntries<EntryType>(entriesData.entries ?? []));
       setStats(statsData);
       setLoading(false);
     });

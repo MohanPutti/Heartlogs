@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { verifyWebhookSignature } from "@/lib/razorpay";
+import { activatePlusOrder } from "@/lib/plus";
 
 export async function POST(req: NextRequest) {
   const rawBody = await req.text();
@@ -20,6 +21,7 @@ export async function POST(req: NextRequest) {
           where: { razorpayOrderId: payment.order_id },
           data: { status: "paid", razorpayPaymentId: payment.id },
         });
+        await activatePlusOrder(payment.order_id, payment.id);
       }
       break;
     }

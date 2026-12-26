@@ -11,6 +11,8 @@ import { motion } from "framer-motion";
 import toast from "react-hot-toast";
 import { ConfirmModal } from "@/components/ui/ConfirmModal";
 import { trackEvent } from "@/lib/analytics";
+import { openEntry } from "@/lib/vault";
+import { VoiceNotes } from "@/components/plus/VoiceNotes";
 
 export default function EntryPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -24,7 +26,7 @@ export default function EntryPage({ params }: { params: Promise<{ id: string }> 
     fetch(`/api/entries/${id}`)
       .then((r) => {
         if (!r.ok) { router.push("/dashboard"); return null; }
-        return r.json();
+        return r.json().then(openEntry<EntryType>);
       })
       .then((data) => {
         if (data) { setEntry(data); setLoading(false); }
@@ -133,6 +135,8 @@ export default function EntryPage({ params }: { params: Promise<{ id: string }> 
         />
       </div>
 
+      <VoiceNotes entryId={id} />
+
       {/* Footer */}
       <div className="mt-12 pt-6 border-t text-xs text-[var(--text-muted)] flex items-center justify-between"
         style={{ borderColor: "var(--border)" }}>
@@ -143,7 +147,7 @@ export default function EntryPage({ params }: { params: Promise<{ id: string }> 
       <ConfirmModal
         open={showDeleteConfirm}
         title="Delete entry?"
-        message="This entry will be permanently deleted. This action can't be undone."
+        message="This entry will be deleted. You won't be able to restore it."
         confirmLabel="Delete"
         destructive
         onConfirm={() => { setShowDeleteConfirm(false); handleDelete(); }}

@@ -6,6 +6,7 @@ import { Search, X, Loader2 } from "lucide-react";
 import { EntryCard } from "@/components/entry/EntryCard";
 import { useSearch } from "@/lib/hooks/useSearch";
 import { EntryType } from "@/types";
+import { openEntries, vaultUnlocked } from "@/lib/vault";
 
 function SearchContent() {
   const searchParams = useSearchParams();
@@ -24,8 +25,8 @@ function SearchContent() {
       setDateLoading(true);
       fetch(`/api/entries?date=${dateParam}`)
         .then((r) => r.json())
-        .then((d) => {
-          setDateEntries(d.entries ?? []);
+        .then(async (d) => {
+          setDateEntries(await openEntries<EntryType>(d.entries ?? []));
           setDateLoading(false);
         });
     }
@@ -33,6 +34,8 @@ function SearchContent() {
 
   function handleChange(v: string) {
     setQuery(v);
+    // Keep search words of an encrypted diary out of the address bar and server logs.
+    if (vaultUnlocked()) return;
     if (v) {
       router.replace(`/search?q=${encodeURIComponent(v)}`);
     } else {

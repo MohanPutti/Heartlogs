@@ -249,3 +249,21 @@ body {
   animation: shimmer 1.5s infinite;
   border-radius: 6px;
 }
+
+/* ── HeartLogs Plus: colour themes and writing fonts ── */
+[data-diary-theme="rose"] { --accent: #b4536b; --accent-light: #d27d92; }
+[data-diary-theme="forest"] { --accent: #4f7a52; --accent-light: #76a179; }
+[data-diary-theme="ocean"] { --accent: #2f6f9f; --accent-light: #5b96c2; }
+[data-diary-font="serif"] .tiptap-content { font-family: var(--font-playfair), Georgia, serif; }
+[data-diary-font="typewriter"] .tiptap-content { font-family: ui-monospace, "Courier New", monospace; }
+[data-diary-font="handwritten"] .tiptap-content { font-family: "Bradley Hand", "Segoe Print", "Comic Sans MS", cursive; }
+
+/* Printed pages are white, so dark mode must not print light text. */
+@media print {
+  :root, [data-theme="dark"] {
+    --bg: #fff;
+    --text-primary: #2c2416;
+    --text-secondary: #4a3f2e;
+    --text-muted: #7a6a54;
+  }
+}

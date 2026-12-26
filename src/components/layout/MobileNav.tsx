@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { LayoutDashboard, Calendar, Settings, BookOpen, Heart, BellRing, MoreHorizontal } from "lucide-react";
+import { LayoutDashboard, Calendar, Settings, BookOpen, Heart, BellRing, MoreHorizontal, TrendingUp, BookHeart, Sparkles } from "lucide-react";
 import { useEditorStore } from "@/lib/stores/editorStore";
 
 const NAV_PRIMARY = [
@@ -12,6 +12,9 @@ const NAV_PRIMARY = [
 ];
 
 const NAV_MORE = [
+  { href: "/plus", icon: Sparkles, label: "Plus" },
+  { href: "/insights", icon: TrendingUp, label: "Insights" },
+  { href: "/yearbook", icon: BookHeart, label: "Year book" },
   { href: "/settings", icon: Settings, label: "Settings" },
   { href: "/blog", icon: BookOpen, label: "Blog" },
   { href: "/donate", icon: Heart, label: "Donate" },

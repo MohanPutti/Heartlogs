@@ -3,6 +3,7 @@
 import { useEffect, useRef, useCallback } from "react";
 import { useEditorStore } from "@/lib/stores/editorStore";
 import { trackEvent } from "@/lib/analytics";
+import { sealFields } from "@/lib/vault";
 
 interface AutosaveOptions {
   entryId: string | null;
@@ -49,11 +50,12 @@ export function useAutosave({
 
     setSaveStatus("saving");
     try {
+      const locked = await sealFields({ title, content });
       if (!currentIdRef.current) {
         const res = await fetch("/api/entries", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ title, content, mood, tags, wordCount, entryDate }),
+          body: JSON.stringify({ ...locked, mood, tags, wordCount, entryDate }),
         });
         if (!res.ok) throw new Error("Failed to create");
         const data = await res.json();
@@ -64,7 +66,7 @@ export function useAutosave({
         const res = await fetch(`/api/entries/${currentIdRef.current}`, {
           method: "PUT",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ title, content, mood, tags, wordCount, entryDate }),
+          body: JSON.stringify({ ...locked, mood, tags, wordCount, entryDate }),
         });
         if (!res.ok) throw new Error("Failed to update");
         trackEvent("Entry Updated", { wordCount, hasMood: mood ? "yes" : "no" });

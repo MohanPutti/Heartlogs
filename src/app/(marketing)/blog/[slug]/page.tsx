@@ -206,7 +206,7 @@ export default async function BlogPostPage({ params }: Props) {
             Start your free private online diary
           </p>
           <p className="text-xs mb-4" style={{ color: "var(--text-muted)" }}>
-            HeartLogs is free, private, and unlimited. No ads, no tracking, no limits.
+            HeartLogs is free to use, with no ads.
           </p>
           <Link
             href="/register"

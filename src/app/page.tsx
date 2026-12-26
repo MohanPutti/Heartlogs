@@ -8,7 +8,7 @@ import { DonateNavLink, DonateFooterLink } from "@/components/DonateLink";
 export const metadata: Metadata = {
   title: "HeartLogs — Free Private Online Diary & Digital Journal | Secure & Safe",
   description:
-    "HeartLogs is a free, private online diary and digital journal. Write daily entries, track your mood, organize with tags, and browse your story on a calendar. Completely private, encrypted, and yours forever — no ads, no tracking, no data sharing.",
+    "HeartLogs is a free online diary and digital journal. Write daily entries, track your mood, organize with tags, and browse your story on a calendar. A personal space for your thoughts, with no ads.",
   keywords: [
     "free online diary",
     "private digital diary",
@@ -20,7 +20,6 @@ export const metadata: Metadata = {
     "digital journal free",
     "journaling app",
     "personal diary",
-    "encrypted diary",
     "private writing app",
   ],
   openGraph: {
@@ -52,7 +51,7 @@ const features = [
   {
     icon: Lock,
     title: "Private & safe — always",
-    desc: "Your diary is completely private. Every entry is tied to your account, behind authentication, and never shared. No ads, no data mining, no third-party access. Your safe digital diary is yours alone.",
+    desc: "Your diary sits behind your own sign-in, and you can add a passcode lock on your device. No ads, just a calm personal space to write.",
   },
   {
     icon: Sparkles,
@@ -77,23 +76,23 @@ const features = [
   {
     icon: Shield,
     title: "Your data, your control",
-    desc: "No tracking pixels, no analytics, no data selling. This private online diary is built with your privacy first. You can edit or delete any entry anytime. What you write stays between you and HeartLogs.",
+    desc: "Your words are for you. We don't sell your data or show ads, and you can edit or delete any entry anytime.",
   },
   {
     icon: HeartPulse,
-    title: "Free forever diary",
-    desc: "No paywalls, no premium tiers, no limits on entries. HeartLogs is a completely free online diary. Write as much as you want, as often as you want — your story deserves a free home.",
+    title: "Free to write",
+    desc: "Write as much as you want, as often as you want. Your diary is free to use — your story deserves a home.",
   },
 ];
 
 const faqs = [
   {
-    q: "Is HeartLogs really free? Will I ever be charged?",
-    a: "Yes, HeartLogs is completely free. There are no premium plans, no monthly subscriptions, and no hidden fees. You can write unlimited entries, add unlimited tags, and use every feature without paying a cent.",
+    q: "Is HeartLogs free?",
+    a: "Yes, writing is free: unlimited entries and tags. HeartLogs Plus is an optional paid plan with extra features.",
   },
   {
     q: "Is my online diary private and safe?",
-    a: "Absolutely. Your diary is protected by authentication — only you can access your account. We do not share, sell, or analyze your entries. No ads, no tracking pixels, no third-party scripts. Your safe digital diary stays private.",
+    a: "Your diary is protected by your sign-in, and you can add a passcode lock. We show no ads and don't sell your data. Our privacy policy explains what we collect.",
   },
   {
     q: "Can I write entries for past dates?",
@@ -109,7 +108,7 @@ const faqs = [
   },
   {
     q: "How is HeartLogs different from other journaling apps?",
-    a: "HeartLogs is a private, free online diary with no limits. Many journal apps restrict free tiers or sell your data. HeartLogs is built differently — privacy-first, feature-rich, and genuinely free forever.",
+    a: "HeartLogs is a simple, free online diary: rich writing, mood tracking, tags, calendar and streaks in any browser, with no ads.",
   },
 ];
 
@@ -191,7 +190,7 @@ export default async function LandingPage() {
           style={{ background: "var(--bg-elevated)", color: "var(--text-secondary)" }}
         >
           <HeartPulse size={12} className="text-[var(--accent)]" />
-          Free private online diary — no ads, no tracking, no limits
+          Free private online diary — no ads
         </div>
         <h1 className="font-display text-4xl md:text-6xl font-bold leading-tight max-w-4xl mb-6" style={{ color: "var(--text-primary)" }}>
           The{" "}
@@ -200,7 +199,7 @@ export default async function LandingPage() {
         </h1>
         <p className="text-lg md:text-xl max-w-2xl mb-10 leading-relaxed" style={{ color: "var(--text-secondary)" }}>
           HeartLogs is a beautiful, safe digital journal where you can write freely, track your mood,{ " "}
-          organize with tags, and reflect on your life — one entry at a time. Completely private, totally free.
+          organize with tags, and reflect on your life — one entry at a time. Personal and free to use.
         </p>
         <div className="flex flex-col sm:flex-row items-center gap-3">
           <Link
@@ -255,7 +254,7 @@ export default async function LandingPage() {
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
           {[
-            { step: "1", title: "Create your free account", desc: "Sign up with email or Google in seconds. No credit card, no commitment, no data shared." },
+            { step: "1", title: "Create your free account", desc: "Sign up with email or Google in seconds. No credit card, no commitment." },
             { step: "2", title: "Write your first entry", desc: "Use the beautiful editor to pour out your thoughts. Add a mood and tags to capture the moment." },
             { step: "3", title: "Build your journaling habit", desc: "Write daily, watch your streak grow, and browse your diary on the calendar. Your story, beautifully kept." },
           ].map(({ step, title, desc }) => (
@@ -332,7 +331,7 @@ export default async function LandingPage() {
           <DonateFooterLink />
           <Link href="/privacy" className="hover:underline">Privacy</Link>
         </div>
-        © {new Date().getFullYear()} HeartLogs · Free private online diary · No ads, no tracking, no limits
+        © {new Date().getFullYear()} HeartLogs · Free private online diary · No ads
       </footer>
 
       {/* JSON-LD structured data */}

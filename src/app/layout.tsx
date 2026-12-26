@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s · HeartLogs",
   },
   description:
-    "HeartLogs is a free, private online diary and digital journal. Write daily entries, track your mood with our mood tracker, organize with tags, browse your story on a calendar, and build journaling streaks. Completely safe, no ads, no tracking, no limits.",
+    "HeartLogs is a free, private online diary and digital journal. Write daily entries, track your mood with our mood tracker, organize with tags, browse your story on a calendar, and build journaling streaks. No ads.",
   metadataBase: new URL("https://heartlogs.com"),
   alternates: { canonical: "/" },
   manifest: "/manifest.webmanifest",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "HeartLogs — Free Private Online Diary & Digital Journal",
     description:
-      "A free, private online diary with mood tracking, tags, calendar view, daily streaks, and a beautiful writing experience. No ads, no tracking, completely safe.",
+      "A free, private online diary with mood tracking, tags, calendar view, daily streaks, and a beautiful writing experience. No ads, free to use.",
     url: "https://heartlogs.com",
     siteName: "HeartLogs",
     type: "website",
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "HeartLogs — Free Private Online Diary",
     description:
-      "Write securely with the best free online diary. Track moods, organize tags, and build a daily journaling habit — completely private.",
+      "Write securely with the best free online diary. Track moods, organize tags, and build a daily journaling habit.",
   },
   robots: {
     index: true,

@@ -4,13 +4,13 @@ import type { Metadata } from "next";
 import { DonateNavLink, DonateFooterLink } from "@/components/DonateLink";
 
 export const metadata: Metadata = {
-  title: "Minimalist Browser Journal — No Ads, No Tracking | HeartLogs Features",
+  title: "Minimalist Browser Journal — No Ads | HeartLogs Features",
   description:
-    "Mood tracking, calendar view, tags, full-text search, and a distraction-free editor — all in a browser journal with no ads, no tracking scripts, and no account limits.",
+    "Mood tracking, calendar view, tags, full-text search, and a distraction-free editor — all in a browser journal with and no ads.",
   openGraph: {
-    title: "Minimalist Browser Journal — No Ads, No Tracking",
+    title: "Minimalist Browser Journal — No Ads",
     description:
-      "A feature-rich, free private online diary with mood tracking, calendar navigation, tags, and search — no ads, no tracking, no subscription.",
+      "A feature-rich, free private online diary with mood tracking, calendar navigation, tags, and search — no ads.",
   },
 };
 
@@ -85,14 +85,14 @@ const detailedFeatures = [
   {
     icon: Lock,
     title: "Private & Secure by Design",
-    tagline: "Your diary is yours alone.",
-    desc: "Every entry is tied to your authenticated account. We use NextAuth with encrypted credential storage or Google OAuth. Passwords are hashed with bcrypt. We run no analytics, no tracking pixels, no third-party scripts. Your private online diary stays private — no data sharing, no data mining, no ads.",
+    tagline: "A personal space, behind your own sign-in.",
+    desc: "Every entry is tied to your authenticated account. Sign in with email or Google. Passwords are hashed with bcrypt. Add a passcode lock for extra peace of mind on your device. No ads.",
     bullets: [
       "Email/password or Google sign-in",
       "bcrypt password hashing",
-      "Zero analytics or tracking",
-      "No third-party scripts or cookies",
-      "Your data is never shared or sold",
+      "Passcode lock",
+      "No ads",
+      "We don't sell your data",
     ],
   },
   {
@@ -109,15 +109,14 @@ const detailedFeatures = [
   },
   {
     icon: Shield,
-    title: "Free Forever — No Limits",
-    tagline: "No paywalls. No premium tiers. No limits.",
-    desc: "HeartLogs is a completely free online diary. Write unlimited entries, add unlimited tags, use every feature without paying a cent. Many journal apps restrict free tiers to 10 entries or sell your data. HeartLogs doesn't. Start your free digital journal today and never worry about hitting a limit.",
+    title: "Free to Use",
+    tagline: "Write as much as you like.",
+    desc: "HeartLogs is a free online diary. Write unlimited entries and add unlimited tags, and start your digital journal today.",
     bullets: [
       "Unlimited entries",
       "Unlimited tags",
-      "All features included",
-      "No premium plans or subscriptions",
-      "Free forever — genuinely",
+      "Mood tracking and streaks",
+      "Free to use",
     ],
   },
 ];
@@ -204,7 +203,7 @@ export default function FeaturesPage() {
           Ready for a better way to journal?
         </h2>
         <p className="text-sm mb-8 max-w-md mx-auto" style={{ color: "var(--text-muted)" }}>
-          Start your free private online diary today. No credit card, no limits, no data sharing.
+          Start your free private online diary today. No credit card needed.
         </p>
         <Link
           href="/register"

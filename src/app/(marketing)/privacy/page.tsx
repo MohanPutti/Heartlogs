@@ -4,9 +4,9 @@ import type { Metadata } from "next";
 import { DonateNavLink, DonateFooterLink } from "@/components/DonateLink";
 
 export const metadata: Metadata = {
-  title: "Zero Tracking Pixels, No Ad Scripts — HeartLogs Privacy Policy",
+  title: "Privacy Policy — HeartLogs",
   description:
-    "No tracking pixels, no ad networks, no third-party analytics reading your entries. See exactly what HeartLogs does (and doesn't) collect — read the full privacy policy.",
+    "What HeartLogs collects, how it is used, and how to contact us about your data.",
 };
 
 export default function PrivacyPage() {
@@ -38,14 +38,14 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-sm mb-8" style={{ color: "var(--text-muted)" }}>
-          Last updated: January 2026
+          Last updated: December 2026
         </p>
 
         <div className="prose prose-sm max-w-none space-y-6" style={{ color: "var(--text-secondary)" }}>
           <section>
             <h2 className="text-lg font-semibold mb-2" style={{ color: "var(--text-primary)" }}>Our promise to you</h2>
             <p className="leading-relaxed">
-              HeartLogs is built on a simple belief: your diary entries belong to you and only you. We do not share, sell, analyse, or monetise your personal journal entries. Period.
+              Your diary entries are yours. We do not sell any data to anyone, or use your entries for advertising.
             </p>
           </section>
 
@@ -57,40 +57,29 @@ export default function PrivacyPage() {
             <ul className="list-disc pl-5 space-y-1 mt-2 text-sm">
               <li><strong>Account information</strong> — your name, email address, and a hashed password (or Google account identifier if you sign in with Google).</li>
               <li><strong>Diary entries</strong> — the content, title, mood, tags, and timestamps you provide when writing.</li>
-              <li><strong>Session data</strong> — standard authentication cookies to keep you logged in. We do not use tracking cookies, analytics cookies, or advertising cookies.</li>
-            </ul>
-          </section>
-
-          <section>
-            <h2 className="text-lg font-semibold mb-2" style={{ color: "var(--text-primary)" }}>What we do NOT collect</h2>
-            <ul className="list-disc pl-5 space-y-1 text-sm">
-              <li>No analytics or tracking scripts</li>
-              <li>No advertising identifiers</li>
-              <li>No location data</li>
-              <li>No browsing history outside HeartLogs</li>
-              <li>No IP logging beyond standard server operations</li>
-              <li>No third-party data sharing</li>
+              <li><strong>Session data</strong> — cookies and browser storage to keep you logged in and remember your preferences.</li>
+              <li><strong>Usage data</strong> — how you use the app, such as pages viewed and features used. We use it only to improve your experience.</li>
             </ul>
           </section>
 
           <section>
             <h2 className="text-lg font-semibold mb-2" style={{ color: "var(--text-primary)" }}>How we protect your data</h2>
             <p className="leading-relaxed">
-              Passwords are hashed using bcrypt with a cost factor of 12. All data is stored in a secure MySQL database. Authentication is handled by NextAuth with JWT-based sessions. Your diary is protected by your account credentials — we cannot read your entries without access to your account.
+              Passwords are hashed using bcrypt with a cost factor of 12. All data is stored in a secure MySQL database. Authentication is handled by NextAuth with JWT-based sessions, and you can add a passcode lock on your device.
             </p>
           </section>
 
           <section>
             <h2 className="text-lg font-semibold mb-2" style={{ color: "var(--text-primary)" }}>Data retention & deletion</h2>
             <p className="leading-relaxed">
-              Your data is retained for as long as your account is active. You can delete any diary entry at any time. If you wish to delete your entire account and all associated data, please contact us. When you delete entries, they are permanently removed from our database.
+              Your data is retained for as long as your account is active. You can delete any diary entry at any time. If you wish to delete your entire account and all associated data, please contact us. Deleted entries no longer appear in your diary.
             </p>
           </section>
 
           <section>
             <h2 className="text-lg font-semibold mb-2" style={{ color: "var(--text-primary)" }}>Third-party services</h2>
             <p className="leading-relaxed">
-              HeartLogs uses Google OAuth as an optional sign-in method. If you choose Google sign-in, Google shares your name, email, and profile picture with us solely for account creation. We do not receive or store your Google password. The application is hosted on AWS EC2. Both providers operate under their own privacy and security standards.
+              We use service providers for analytics, only to improve your experience. HeartLogs also offers Google OAuth as an optional sign-in method, and uses Razorpay for Plus payments and donations, and PayPal for donations. If you choose Google sign-in, Google shares your name, email, and profile picture with us solely for account creation. We do not receive or store your Google password. The application is hosted on AWS EC2. These providers operate under their own privacy and security standards.
             </p>
           </section>
 

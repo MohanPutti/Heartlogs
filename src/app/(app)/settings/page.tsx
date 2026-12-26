@@ -12,6 +12,8 @@ import { PushNotificationManager } from "@/components/pwa/PushNotificationManage
 import { JournalReminderSettings } from "@/components/pwa/JournalReminderSettings";
 import { InstallSettings } from "@/components/pwa/InstallSettings";
 import { AppLockSettings } from "@/components/app-lock/AppLockSettings";
+import { EncryptionSettings } from "@/components/plus/EncryptionSettings";
+import { DiaryStyleSettings } from "@/components/plus/DiaryStyle";
 
 export default function SettingsPage() {
   return (
@@ -143,6 +145,9 @@ function SettingsPageInner() {
             </div>
             <ThemeToggle />
           </div>
+          <div className="mt-4 pt-4 border-t" style={{ borderColor: "var(--border)" }}>
+            <DiaryStyleSettings />
+          </div>
         </div>
       </section>
 
@@ -170,6 +175,9 @@ function SettingsPageInner() {
         <h2 className="text-sm font-semibold text-[var(--text-muted)] uppercase tracking-wide mb-4">Security</h2>
         <div className="rounded-2xl border p-5 space-y-4" style={{ background: "var(--card-bg)", borderColor: "var(--border)" }}>
           <AppLockSettings />
+          <div className="pt-4 border-t" style={{ borderColor: "var(--border)" }}>
+            <EncryptionSettings />
+          </div>
           <div className="pt-4 border-t" style={{ borderColor: "var(--border)" }} />
           <form onSubmit={handleChangePassword} className="space-y-3">
             <div>

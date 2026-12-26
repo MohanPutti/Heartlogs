@@ -22,6 +22,14 @@ interface DiaryEditorProps {
   onEnsureEntryId?: () => Promise<string | null>;
 }
 
+function parseContent(value?: string) {
+  try {
+    return value ? JSON.parse(value) : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 export function DiaryEditor({
   initialContent,
   onChange,
@@ -44,7 +52,7 @@ export function DiaryEditor({
       FontFamily,
     ],
     editable: !readOnly,
-    content: initialContent ? JSON.parse(initialContent) : undefined,
+    content: parseContent(initialContent),
     onUpdate({ editor }) {
       if (!readOnly) {
         const json = JSON.stringify(editor.getJSON());

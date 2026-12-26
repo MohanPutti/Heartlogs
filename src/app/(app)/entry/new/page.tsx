@@ -10,6 +10,7 @@ import { useAutosave } from "@/lib/hooks/useAutosave";
 import { format } from "date-fns";
 import { ArrowLeft, Save, Loader2, Check } from "lucide-react";
 import { DatePicker } from "@/components/ui/DatePicker";
+import { TemplatePicker } from "@/components/plus/TemplatePicker";
 
 function NewEntryContent() {
   const router = useRouter();
@@ -18,6 +19,7 @@ function NewEntryContent() {
   const [content, setContent] = useState("{}");
   const [wordCount, setWordCount] = useState(0);
   const [entryId, setEntryId] = useState<string | null>(null);
+  const [template, setTemplate] = useState<{ content: string; version: number } | null>(null);
 
   const [entryDate, setEntryDate] = useState(() => {
     return searchParams.get("date") ?? format(new Date(), "yyyy-MM-dd");
@@ -68,8 +70,20 @@ function NewEntryContent() {
         <TagsInput />
       </div>
 
+      {/* Only on an empty page, so nothing typed is ever replaced. */}
+      {!wordCount && (
+        <TemplatePicker
+          onPick={(picked) => {
+            setContent(picked);
+            setTemplate({ content: picked, version: (template?.version ?? 0) + 1 });
+          }}
+        />
+      )}
+
       <div className="flex-1 overflow-hidden">
         <DiaryEditor
+          key={template?.version ?? 0}
+          initialContent={template?.content}
           onChange={(json, words) => { setContent(json); setWordCount(words); }}
           onEnsureEntryId={save}
         />

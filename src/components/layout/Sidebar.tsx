@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { HeartPulse, LayoutDashboard, Calendar, Search, Settings, PenLine, LogOut, BookOpen, Heart, BellRing } from "lucide-react";
+import { HeartPulse, LayoutDashboard, Calendar, Search, Settings, PenLine, LogOut, BookOpen, Heart, BellRing, TrendingUp, BookHeart, Sparkles } from "lucide-react";
 import { signOut, useSession } from "next-auth/react";
 import { ThemeToggle } from "./ThemeToggle";
 import Image from "next/image";
@@ -12,9 +12,12 @@ const NAV = [
   { href: "/dashboard", icon: LayoutDashboard, label: "Dashboard" },
   { href: "/calendar", icon: Calendar, label: "Calendar" },
   { href: "/reminders", icon: BellRing, label: "Reminders" },
+  { href: "/insights", icon: TrendingUp, label: "Insights" },
+  { href: "/yearbook", icon: BookHeart, label: "Year book" },
   { href: "/search", icon: Search, label: "Search" },
   { href: "/blog", icon: BookOpen, label: "Blog" },
   { href: "/donate", icon: Heart, label: "Donate" },
+  { href: "/plus", icon: Sparkles, label: "Plus" },
   { href: "/settings", icon: Settings, label: "Settings" },
 ];
 

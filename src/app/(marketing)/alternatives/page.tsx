@@ -6,7 +6,7 @@ import { DonateNavLink, DonateFooterLink } from "@/components/DonateLink";
 export const metadata: Metadata = {
   title: "Best Free Online Diary Alternatives — HeartLogs vs Day One, Journey & More",
   description:
-    "Comparing online diary and digital journal apps? See how HeartLogs stacks up against Day One, Journey, Penzu, and other popular journaling apps — free, private, and no limits.",
+    "Comparing online diary and digital journal apps? See how HeartLogs stacks up against Day One, Journey, Penzu, and other popular journaling apps — free to use, in any browser.",
   alternates: { canonical: "/alternatives" },
   openGraph: {
     title: "Best Free Online Diary Alternatives — HeartLogs vs Day One, Journey & More",
@@ -29,14 +29,13 @@ const apps = [
   {
     name: "HeartLogs",
     highlight: true,
-    price: "Free forever",
+    price: "Free to use",
     platform: "Web (any device)",
     mood: true,
     tags: true,
     search: true,
     streaks: true,
     ads: false,
-    tracking: false,
     limits: "None",
   },
   {
@@ -48,7 +47,6 @@ const apps = [
     search: true,
     streaks: false,
     ads: false,
-    tracking: true,
     limits: "Free tier caps entries and photos",
   },
   {
@@ -60,7 +58,6 @@ const apps = [
     search: true,
     streaks: false,
     ads: false,
-    tracking: true,
     limits: "Free tier limits sync across devices",
   },
   {
@@ -72,7 +69,6 @@ const apps = [
     search: true,
     streaks: false,
     ads: true,
-    tracking: true,
     limits: "Free tier restricts customization",
   },
 ];
@@ -88,7 +84,7 @@ const faqs = [
   },
   {
     q: "Is there a free alternative to Journey?",
-    a: "HeartLogs offers similar core journaling features to Journey — mood tracking, tags, calendar view — as a web app, completely free, without needing a premium plan to sync across devices since it works from any browser you're signed into.",
+    a: "HeartLogs offers similar core journaling features to Journey — mood tracking, tags, calendar view — as a web app, free to use, without needing a premium plan to sync across devices since it works from any browser you're signed into.",
   },
   {
     q: "Do I have to install anything to use HeartLogs?",
@@ -261,7 +257,7 @@ export default function AlternativesPage() {
           Try the free alternative
         </h2>
         <p className="text-sm mb-8 max-w-md mx-auto" style={{ color: "var(--text-muted)" }}>
-          No subscription, no ads, no limits. Start your private online diary in seconds.
+          Free to start, with no ads. Start your private online diary in seconds.
         </p>
         <Link
           href="/register"

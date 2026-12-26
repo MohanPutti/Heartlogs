@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 };
 
 const rows = [
-  { label: "Price", heartlogs: "Free forever", other: "Free tier limited; premium subscription for sync & unlimited entries" },
+  { label: "Price", heartlogs: "Free to use", other: "Free tier limited; premium subscription for sync & unlimited entries" },
   { label: "Platform", heartlogs: "Any browser — phone, tablet, or computer", other: "iOS and Mac primarily; web and Android are limited" },
   { label: "Mood tracking", heartlogs: true, other: true },
   { label: "Tags", heartlogs: true, other: true },
@@ -33,7 +33,6 @@ const rows = [
   { label: "Daily streaks", heartlogs: true, other: false },
   { label: "Calendar view", heartlogs: true, other: true },
   { label: "Ads", heartlogs: false, other: false },
-  { label: "Analytics/tracking scripts", heartlogs: false, other: true },
   { label: "Entry limit on free tier", heartlogs: "None", other: "Capped entries and photos" },
 ];
 
@@ -173,7 +172,7 @@ export default function DayOneComparisonPage() {
           Try the free alternative to Day One
         </h2>
         <p className="text-sm mb-8 max-w-md mx-auto" style={{ color: "var(--text-muted)" }}>
-          No subscription, no ads, no limits. Start your private online diary in seconds.
+          Free to start, with no ads. Start your private online diary in seconds.
         </p>
         <Link
           href="/register"

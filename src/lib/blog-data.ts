@@ -90,7 +90,7 @@ Before choosing a private online diary, ask these questions:
 
 ### Why HeartLogs is different
 
-Most journaling apps are businesses first and tools second. They need to monetize, which means ads, premium tiers, or data selling. HeartLogs was built differently — as a genuinely free private online diary that respects your privacy and never limits what you can write.
+Most journaling apps are businesses first and tools second. They need to make money, and that shapes what you get. HeartLogs was built — as a free online diary that respects your privacy and never limits what you can write.
 
 There are no upgrade prompts, no "you've hit your limit" messages, no ads reading your private thoughts. Just a beautiful, safe place to write.
 
@@ -196,9 +196,9 @@ The best time to start a journaling habit was a year ago. The second best time i
 
 When you pour your deepest thoughts into a digital journal, privacy isn't optional — it's essential. Here's what you need to know about keeping your private online diary safe.
 
-### 1. Choose a diary with no tracking
+### 1. Choose a diary with a clear privacy policy
 
-Many free apps track your behavior, serve ads, or even analyze your content. Look for an online diary that explicitly states: no analytics, no ads, no third-party scripts. HeartLogs runs zero tracking pixels and never reads your entries.
+Many free apps track your behavior, serve ads, or even analyze your content. Read the privacy policy to see what is collected and who it is shared with.
 
 ### 2. Strong authentication matters
 
@@ -357,7 +357,7 @@ Journaling also isn't automatically therapeutic. Research shows that ruminating 
 
 ### A tool that meets you where you are
 
-Whether you're in active therapy, between therapists, or just building better self-awareness on your own, a private digital diary like HeartLogs gives you a judgment-free space to think out loud. Mood tracking shows your patterns over time, tags help you organize entries by theme, and everything stays completely private.
+Whether you're in active therapy, between therapists, or just building better self-awareness on your own, a private digital diary like HeartLogs gives you a judgment-free space to think out loud. Mood tracking shows your patterns over time, tags help you organize entries by theme, and everything stays in your own account.
 
 Journaling won't replace the professional support you might need — but it's one of the easiest, most consistent habits you can build to support your mental wellness alongside it.
     `.trim(),
@@ -455,18 +455,18 @@ The people who get the most out of journaling over the years aren't the ones who
   },
   {
     slug: "free-online-diary-no-tracking-pixels",
-    title: "A Free Online Diary Without Tracking Pixels, Ad SDKs, or Analytics Scripts",
+    title: "How to Check a Diary App's Privacy Before You Write",
     description:
-      "Most 'free' diary apps pay for their servers with your data. Here's how to check what's actually running on a journaling app, and why HeartLogs was built with zero tracking pixels or ad scripts.",
+      "A short checklist for judging how a journaling app handles your data.",
     date: "2026-09-01",
     author: "HeartLogs Team",
-    tags: ["privacy", "no tracking", "free diary app", "digital diary"],
+    tags: ["privacy", "online safety", "free diary app", "digital diary"],
     content: `
-## Why "free" journaling apps usually aren't tracking-free
+## Why privacy matters in a journaling app
 
-If a diary app costs nothing and has no premium tier, something else is usually paying the bills — and that's often you, through analytics SDKs, ad networks, or "anonymized" data sharing baked into the app. Journaling apps are an especially sensitive place for this, since the whole point is writing down things you wouldn't say anywhere else.
+A journal is where people write things they wouldn't say anywhere else, so it is worth knowing how an app handles that writing before you start.
 
-The catch is that most people never check. Tracking pixels and third-party SDKs don't show up in the app itself — they run silently in the background.
+Most people never check, and it only takes a few minutes.
 
 ### How to actually check what's tracking you
 
@@ -477,23 +477,13 @@ You don't need to be technical to check this yourself:
 - **Check if the app has an ad-free "premium" tier.** If removing ads is a paid upgrade, the free tier is ad-supported by definition — and ad-supported almost always means tracked.
 - **Look for a cookie/consent banner listing dozens of "partners."** A diary app that needs to disclose 40+ advertising partners is not a private space.
 
-### What "no tracking" actually means at HeartLogs
-
-We built HeartLogs specifically because most "private" diary apps we tried weren't. Concretely:
-
-- **No ad network scripts** — nothing from Google Ads, Meta, or any ad SDK runs on the site
-- **No third-party analytics reading entry content** — we don't run behavioral analytics tools that fingerprint what you write
-- **No tracking pixels** — no invisible 1x1 images phoning home on every page load
-- **No data sharing or selling** — your entries are yours; read the full [privacy policy](/privacy) for the specifics
-- **Free forever, no premium unlock** — there's no ad-supported tier to begin with, so there's nothing to remove by paying
-
 ### Why this matters more for a diary than any other app
 
 You'll tolerate tracking on a weather app. A diary is different — it's where people write about relationships, mental health, grief, and things they're still figuring out. If that content is anywhere near an ad-targeting pipeline, even "anonymized," it's a risk that doesn't need to exist.
 
-### Try it without tracking scripts running
+### Start writing
 
-You can verify everything above yourself — open dev tools, check the network tab, read the privacy policy. Then [create a free account](/register) and start writing somewhere that isn't quietly measuring you back.
-    `.trim(),
+[Create your free HeartLogs diary](/register). Our [privacy policy](/privacy) explains what we collect.
+`.trim(),
   },
 ];
